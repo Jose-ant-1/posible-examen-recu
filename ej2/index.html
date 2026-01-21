@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="script.js" type="module"></script>
+    <style>
+        /* Estilos básicos para la lista de productos */
+        .product-card {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .product-card img {
+            width: 100%;
+            max-height: 150px;
+            object-fit: cover;
+            margin-bottom: 10px;
+            border-radius: 4px;
+        }
+        .product-card input[type="number"] {
+            width: 60px;
+            text-align: center;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body class="bg-light p-4">
+<div class="container mt-4">
+
+    <header class="mb-5 text-center">
+        <h1 class="fw-bold text-success"></h1>
+    </header>
+
+    <section id="productos">
+        <h2 class="mb-4 text-primary">Productos Disponibles</h2>
+        <div id="product-container" class="row row-cols-1 row-cols-md-4 g-4">
+        </div>
+    </section>
+
+    <hr class="my-5">
+
+    <section id="carrito">
+        <h2 class="mb-4 text-danger">Carrito de Compras</h2>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover tablaCarrito">
+                <thead class="bg-dark text-white">
+                <tr>
+                    <th>Nombre</th>
+                    <th class="text-center">Precio Unitario</th>
+                    <th class="text-center">Cantidad</th>
+                    <th class="text-center">Total</th>
+                    <th class="text-center">Acción</th>
+                </tr>
+                </thead>
+                <tbody id="carritoBody">
+                </tbody>
+            </table>
+        </div>
+
+        <div id="totalDiv" class="d-flex justify-content-end mt-4">
+        </div>
+    </section>
+
+</div>
+
+
+</body>
+</html>
